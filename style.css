@@ -1,0 +1,175 @@
+
+h1 {
+    display: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: blanchedalmond;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+
+.p1_back {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 70% center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation-name: chal;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 92%, 0% 100%);
+}
+
+#p1_btn {
+    color: white;
+    background-color: black;
+    outline: 0;
+    border: 0;
+    border-radius: 2rem;
+    width: 15rem;
+    padding: 1rem;
+    font-size: 150%;
+    opacity: 0.8;
+    display: inline-block;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+
+
+@keyframes chal {
+    0% {
+        background-image: url(images/WhatsApp\ Image\ 2026-12-21\ at\ 15.26.43.jpeg);
+        background-position: 70% center;
+    }
+    50% {
+        background-image: url(images/WhatsApp\ Image\ 2026-12-21\ at\ 15.30.08.jpeg);
+        background-position: 61% center;
+    }
+    100% {
+        background-image: url(images/WhatsApp\ Image\ 2026-12-21\ at\ 15.30.36.jpeg);
+        background-position: 74% center;
+    }
+}
+
+
+.p2_stats {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 6rem max(8vw, 2rem);
+    box-sizing: border-box;
+    margin: auto;
+    background: #261b16;
+    color: #fff7ec;
+}
+
+
+
+.moment {
+    padding-top: 1rem;
+    padding-bottom: 5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.sec_img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(86vw, 900px);
+    max-height: 85vh;
+    margin: auto;
+    border-radius: 0.75rem;
+}
+
+.sec_img + .sec_img {
+    margin-top: 1rem;
+}
+
+.follow_up {
+    width: min(78vw, 760px);
+    margin: 0 auto;
+    background-color: blanchedalmond;
+}
+
+.title {
+    font-size: 300%;
+    color: white;
+}
+
+.bold {
+    text-align: center;
+    font-weight: bold;
+    font-size: 150%;
+    padding: 4rem;
+}
+
+.timeline {
+    position: relative;
+    padding: 8rem 0 4rem;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 4rem;
+    bottom: 3rem;
+    left: 50%;
+    width: 3px;
+    background: rgba(67, 45, 28, 0.45);
+    transform: translateX(-50%);
+}
+
+.timeline_arrow {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    width: 1.1rem;
+    height: 1.1rem;
+    border-right: 3px solid rgba(67, 45, 28, 0.65);
+    border-bottom: 3px solid rgba(67, 45, 28, 0.65);
+    transform: translateX(-50%) rotate(45deg);
+}
+
+.p2_stats h2,
+.p2_stats p {
+    max-width: 950px;
+    margin: 0 auto;
+    font-family: "Parisienne", "Brush Script MT", cursive;
+    font-weight: normal;
+    text-align: center;
+}
+
+.p2_stats h2 {
+    margin-bottom: 2rem;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.p2_stats p {
+    font-size: clamp(2.7rem, 6vw, 5.6rem);
+    line-height: 1.35;
+}
+
+#intro {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+@media screen and (max-width: 600px) {
+    .sec_img {
+        max-height: none;
+    }
+
+    .bold {
+        padding: 2.5rem 1rem;
+    }
+}
