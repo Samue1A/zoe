@@ -155,8 +155,12 @@ body {
 }
 
 .p2_stats p {
-    font-size: clamp(2.7rem, 6vw, 5.6rem);
-    line-height: 1.35;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto 1.5rem;
+    font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+    line-height: 1.5;
+    text-align: left;
 }
 
 #intro {
